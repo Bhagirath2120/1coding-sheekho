@@ -22,7 +22,7 @@ void Display_function(Box Z1)
 {
    Box a1;
 
-   cout << Z1.a + Z1.b << endl;
+   cout << Z1.a  +  Z1.b << endl;
 }
 
 int main()
