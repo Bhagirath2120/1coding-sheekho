@@ -8,7 +8,7 @@ public:
    int hello(int x, int y)
    {
 
-      cout << "hii" << endl;
+      cout << "hii " << endl;
    }
 };
 
