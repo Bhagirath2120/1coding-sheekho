@@ -24,5 +24,5 @@ int main()
 {
     Vivo Obj;
     Obj.mic = 100;
-    cout << " Vivo ka mic " << Obj.mic << endl;
+    cout << " Vivo ka  mic " << Obj.mic << endl;
 }
