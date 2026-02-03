@@ -12,7 +12,7 @@ public:
    }
 };
 
-class GlaS2 : public GlaS1
+class GlaS2 :  public GlaS1
 {
 public:
    int hello(int h)
