@@ -8,7 +8,7 @@ class Box
    int a, b;
 
 public:
-   void First_function( int x, int y)
+   void First_function ( int x, int y)
    {
       a = x;
       b = y;
