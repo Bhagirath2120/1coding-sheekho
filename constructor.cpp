@@ -2,7 +2,7 @@
   that is autometically colled when object is created
 2.Enables an object to initialise itself at the time of
   its creation. this is known as automatically initialise of object
-3. it is treated as aspecial  member function because its name is the same as class
+3. it is treated as aspecial   member function because its name is the same as class
 */
 #include <iostream>
 using namespace std;
