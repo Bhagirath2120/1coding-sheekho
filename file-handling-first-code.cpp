@@ -10,6 +10,6 @@ int main()
 
     a2.open("hello.txt ");
     a2 << " hello world";
-    a2.close();
+      a2.close();
     getch();
 }
