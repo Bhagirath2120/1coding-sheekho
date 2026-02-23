@@ -6,7 +6,7 @@ using namespace std;
 int main()
 {
 
-  ofstream fout;
+   ofstream fout;
   fout.open("a.txt");
   fout << "hello world";
   fout.close();
