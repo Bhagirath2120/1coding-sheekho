@@ -4,9 +4,9 @@
   its creation. this is known as automatically initialise of object
 3. it is treated as aspecial   member function because its name is the same as class
 */
-#include <iostream>
+#include  <iostream>
 using namespace std;
-class student
+ class student
 {
 
 public:
