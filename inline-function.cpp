@@ -5,6 +5,7 @@ using namespace std;
 inline void hello()
 {
 
+    
     cout << "hello" << endl;
 }
 
