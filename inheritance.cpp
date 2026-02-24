@@ -5,7 +5,7 @@ class Nokia
 {
 public:
     int mic;
-    int faceID;
+     int faceID;
 };
 
 class Oppo : public Nokia
