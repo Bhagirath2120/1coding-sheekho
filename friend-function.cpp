@@ -13,7 +13,7 @@ public:
       a = x;
       b = y;
 
-      cout << "hello world1" << endl;
+      cout  << "hello world1" << endl;
    }
 
    friend void Display_function(Box Z1);
